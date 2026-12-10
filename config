@@ -1,0 +1,10 @@
+# Apariencia de terminal para Orca (Ajustes > Terminal > Importar desde Ghostty).
+# Colores: tema de la app "Orca Midnight". Fuente y margenes: los de Herdr.
+theme = orca-midnight
+font-family = Cascadia Mono
+font-size = 14
+window-padding-x = 12
+window-padding-y = 10
+# --border de Midnight
+split-divider-color = #343a47
+cursor-style = block

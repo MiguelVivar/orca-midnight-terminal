@@ -1,0 +1,24 @@
+# Orca Midnight (plugin stablyai.orca-midnight-theme) como tema de terminal.
+# Colores tomados de themes/midnight.json: superficie del editor, texto y colores de sintaxis.
+background = #0c0e12
+foreground = #e8eaf0
+cursor-color = #e8eaf0
+cursor-text = #0c0e12
+selection-background = #343a47
+selection-foreground = #f4f5f8
+palette = 0=#242832
+palette = 1=#ff7b7b
+palette = 2=#a6d9a0
+palette = 3=#f0c27b
+palette = 4=#86b6ff
+palette = 5=#b9a7f8
+palette = 6=#76d2d0
+palette = 7=#dfe2e9
+palette = 8=#7f879a
+palette = 9=#ff9393
+palette = 10=#b6e0b1
+palette = 11=#f3cd93
+palette = 12=#9cc3ff
+palette = 13=#c6b7f9
+palette = 14=#8fdad8
+palette = 15=#f4f5f8
